@@ -1,0 +1,87 @@
+{
+  "_id": "@tencent-weixin/openclaw-weixin-cli@2.1.4",
+  "_rev": "10-4a8de5d656b3af5ea53956cdb3bae5ae",
+  "name": "@tencent-weixin/openclaw-weixin-cli",
+  "dist-tags": {
+    "latest": "2.1.4"
+  },
+  "versions": [
+    "1.0.0",
+    "1.0.1",
+    "1.0.2",
+    "1.0.3",
+    "2.0.1",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4"
+  ],
+  "time": {
+    "created": "2026-03-21T13:39:48.225Z",
+    "modified": "2026-09-01T02:43:17.586Z",
+    "1.0.0": "2026-03-21T13:39:48.455Z",
+    "1.0.1": "2026-03-21T14:36:25.119Z",
+    "1.0.2": "2026-03-21T14:50:38.585Z",
+    "1.0.3": "2026-03-23T14:18:18.472Z",
+    "2.0.1": "2026-03-24T07:05:00.097Z",
+    "2.1.1": "2026-03-27T17:37:06.310Z",
+    "2.1.2": "2026-03-31T14:15:24.696Z",
+    "2.1.3": "2026-05-04T11:01:36.967Z",
+    "2.1.4": "2026-05-15T09:53:51.369Z"
+  },
+  "author": "Tencent",
+  "license": "MIT",
+  "description": "Lightweight installer for the OpenClaw Weixin channel plugin",
+  "maintainers": [
+    "amikara <fredynai@tencent.com>",
+    "pumpkinxing <pumpkinxing@tencent.com>",
+    "jfengjiang <jfengjiang@tencent.com>",
+    "yubingluo <yubingluo@tencent.com>",
+    "unixliang <unixliang@tencent.com>",
+    "ruiqihong <ruiqihong@tencent.com>"
+  ],
+  "readmeFilename": "README.md",
+  "version": "2.1.4",
+  "bin": {
+    "weixin-installer": "cli.mjs"
+  },
+  "dist": {
+    "shasum": "acd21fb099b905356e3e7e5a7cebd9e29e36e89a",
+    "tarball": "https://registry.npmjs.org/@tencent-weixin/openclaw-weixin-cli/-/openclaw-weixin-cli-2.1.4.tgz",
+    "fileCount": 6,
+    "integrity": "sha512-+hHCsfLqwFSd4pPyB9tp++/agWFrWZeRNj/Zy4FZDd1N7BlYoQA0FOLen/wbv3liM+CVZYGCXgDA5kvpF7prEg==",
+    "signatures": [
+      {
+        "sig": "MEUCIQDO/kMUEkhDCnFgq6shrUJ4V0+jQ1EAP3lIWjXE8OemxQIgX6u2VrAdZZ7lZDBxcqV5GzekbBG0a6C1y8vvMRIz87k=",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      }
+    ],
+    "unpackedSize": 22758
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "gitHead": "4cbf0a22f16446ac2ce420e5cd250546f202521c",
+  "scripts": {},
+  "_npmUser": "pumpkinxing <pumpkinxing@tencent.com>",
+  "_npmVersion": "10.9.4",
+  "directories": {},
+  "_nodeVersion": "22.22.1",
+  "_hasShrinkwrap": false,
+  "devDependencies": {
+    "openclaw": "2026.3.22"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.3.0"
+  },
+  "peerDependenciesMeta": {
+    "openclaw": {
+      "optional": true
+    }
+  },
+  "_npmOperationalInternal": {
+    "tmp": "tmp/openclaw-weixin-cli_2.1.4_1778838831210_0.4272713499317353",
+    "host": "s3://npm-registry-packages-npm-production"
+  }
+}

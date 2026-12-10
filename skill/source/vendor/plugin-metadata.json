@@ -1,0 +1,167 @@
+{
+  "_id": "@tencent-weixin/openclaw-weixin@2.4.10",
+  "_rev": "34-be57eb111bd46fad9098ccba17d8deea",
+  "name": "@tencent-weixin/openclaw-weixin",
+  "dist-tags": {
+    "compat-host-gte2026.3.0-lt2026.3.22": "1.0.3",
+    "legacy": "1.0.3",
+    "beta": "2.4.9-beta.0",
+    "latest": "2.4.10"
+  },
+  "versions": [
+    "1.0.0",
+    "1.0.1",
+    "1.0.2",
+    "1.0.3",
+    "2.0.1",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.1.5",
+    "2.1.6",
+    "2.1.7",
+    "2.1.8",
+    "2.1.9",
+    "2.1.10",
+    "2.3.1",
+    "2.4.1",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.8",
+    "2.4.9-beta.0",
+    "2.4.9",
+    "2.4.10"
+  ],
+  "time": {
+    "created": "2026-03-21T13:39:24.372Z",
+    "modified": "2026-10-11T01:02:07.580Z",
+    "1.0.0": "2026-03-21T13:39:24.601Z",
+    "1.0.1": "2026-03-21T14:35:54.954Z",
+    "1.0.2": "2026-03-21T15:43:24.503Z",
+    "1.0.3": "2026-03-23T11:58:42.025Z",
+    "2.0.1": "2026-03-24T07:04:52.337Z",
+    "2.1.1": "2026-03-27T15:55:35.941Z",
+    "2.1.2": "2026-04-01T10:38:53.087Z",
+    "2.1.3": "2026-04-01T16:24:55.663Z",
+    "2.1.4": "2026-04-03T07:49:17.777Z",
+    "2.1.5": "2026-04-03T10:14:56.852Z",
+    "2.1.6": "2026-04-03T18:39:21.550Z",
+    "2.1.7": "2026-04-07T07:46:42.487Z",
+    "2.1.8": "2026-04-10T15:28:48.893Z",
+    "2.1.9": "2026-04-20T13:55:56.730Z",
+    "2.1.10": "2026-04-24T12:47:56.919Z",
+    "2.3.1": "2026-04-28T14:53:48.517Z",
+    "2.4.1": "2026-05-04T11:02:05.215Z",
+    "2.4.2": "2026-05-07T09:17:58.399Z",
+    "2.4.3": "2026-05-08T15:21:54.254Z",
+    "2.4.4": "2026-05-22T08:12:32.722Z",
+    "2.4.5": "2026-06-22T13:17:28.529Z",
+    "2.4.6": "2026-06-22T13:23:39.041Z",
+    "2.4.8": "2026-09-01T02:49:09.161Z",
+    "2.4.9-beta.0": "2026-09-08T08:59:44.333Z",
+    "2.4.9": "2026-09-17T04:20:17.142Z",
+    "2.4.10": "2026-10-11T01:02:07.263Z"
+  },
+  "author": "Tencent",
+  "license": "MIT",
+  "description": "OpenClaw Weixin channel",
+  "maintainers": [
+    "amikara <fredynai@tencent.com>",
+    "pumpkinxing <pumpkinxing@tencent.com>",
+    "jfengjiang <jfengjiang@tencent.com>",
+    "yubingluo <yubingluo@tencent.com>",
+    "unixliang <unixliang@tencent.com>",
+    "ruiqihong <ruiqihong@tencent.com>",
+    "zengyi1001 <zengyi1001@gmail.com>"
+  ],
+  "readmeFilename": "README.zh_CN.md",
+  "dist": {
+    "shasum": "e50fdb193d5eda3b7d0090bd4b8ea0a53491bbe4",
+    "tarball": "https://registry.npmjs.org/@tencent-weixin/openclaw-weixin/-/openclaw-weixin-2.4.10.tgz",
+    "fileCount": 131,
+    "integrity": "sha512-qCN7rFtBK5BO/i5YGEJLdpC/8WQrm0dtPlQ0xNxku4RSyzGaRsiBoLVheU5hgpoOIBvfc5pUwKTktMbROLcIVg==",
+    "signatures": [
+      {
+        "sig": "MEUCIQCEQOivIsmCZjR6yBixGDXEHo9i5DvMJAUtlos7nWn8kgIgOYz+tLkSBtA/yfpjqZb3OElQmk7tzi9UMr5VDPbr8Yk=",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      },
+      {
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+        "sig": "MEYCIQCfrjVOsgOTNwoR7dyS5k5MV0ZNT/YsPIS3Fd3eqjdvvQIhAMTvaywwLb5ygVS8t7ehjFAAUchOWwIRadF7+3zl9nE4"
+      }
+    ],
+    "unpackedSize": 696593
+  },
+  "type": "module",
+  "_from": "file:/data/home/patrickzeng/dev/repo/weclaw/.release/external/2.4.10/build-4Smlh4/tencent-weixin-openclaw-weixin-2.4.10.tgz",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "ci": "npm run format:check && npm run lint && npm run typecheck && npm run test:unit && npm run build",
+    "lint": "oxlint src index.ts",
+    "test": "vitest run --coverage",
+    "build": "npm run clean && tsc",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "test:unit": "vitest run --coverage=false",
+    "typecheck": "tsc --noEmit",
+    "format:check": "oxfmt --check src index.ts",
+    "test:coverage": "vitest run --coverage",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "version": "2.4.10",
+  "_npmUser": "zengyi1001 <zengyi1001@gmail.com>",
+  "openclaw": {
+    "channel": {
+      "id": "openclaw-weixin",
+      "blurb": "Weixin channel",
+      "label": "openclaw-weixin",
+      "order": 75,
+      "docsPath": "/channels/openclaw-weixin",
+      "docsLabel": "openclaw-weixin",
+      "selectionLabel": "openclaw-weixin"
+    },
+    "install": {
+      "npmSpec": "@tencent-weixin/openclaw-weixin",
+      "defaultChoice": "npm",
+      "minHostVersion": ">=2026.5.12"
+    },
+    "extensions": [
+      "./index.ts"
+    ],
+    "runtimeExtensions": [
+      "./dist/index.js"
+    ]
+  },
+  "_resolved": "/data/home/patrickzeng/dev/repo/weclaw/.release/external/2.4.10/build-4Smlh4/tencent-weixin-openclaw-weixin-2.4.10.tgz",
+  "_integrity": "sha512-qCN7rFtBK5BO/i5YGEJLdpC/8WQrm0dtPlQ0xNxku4RSyzGaRsiBoLVheU5hgpoOIBvfc5pUwKTktMbROLcIVg==",
+  "_npmVersion": "11.19.0",
+  "directories": {},
+  "ilink_appid": "bot",
+  "_nodeVersion": "24.20.0",
+  "dependencies": {
+    "zod": "^4.3.6",
+    "qrcode-terminal": "0.12.0"
+  },
+  "_hasShrinkwrap": false,
+  "devDependencies": {
+    "oxfmt": "0.60.0",
+    "oxlint": "1.80.0",
+    "vitest": "^3.1.0",
+    "openclaw": "2026.8.1",
+    "silk-wasm": "^3.7.1",
+    "typescript": "^5.8.0",
+    "@vitest/coverage-v8": "^3.1.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.5.12"
+  },
+  "_npmOperationalInternal": {
+    "host": "s3://npm-registry-packages-npm-production",
+    "tmp": "tmp/openclaw-weixin_2.4.10_1791680527156_0.1310029282107894"
+  }
+}
