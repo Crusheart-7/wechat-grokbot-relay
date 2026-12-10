@@ -1,0 +1,13 @@
+This project includes code adapted from the MIT-licensed package
+@tencent-weixin/openclaw-weixin version 2.4.10.
+
+  Copyright (C) 2026 Tencent. All rights reserved.
+  https://github.com/Tencent/openclaw-weixin (upstream package name)
+
+Adapted files
+  src/ilink/api.mjs     from src/api/api.ts and the protocol types in src/api/types.ts
+  src/ilink/login.mjs   from src/auth/login-qr.ts
+  src/ilink/redact.mjs  from src/util/redact.ts
+
+The OpenClaw plugin SDK is not a dependency and is not imported.
+The license text is in the LICENSE file.

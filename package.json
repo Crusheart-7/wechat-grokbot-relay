@@ -1,0 +1,17 @@
+{
+  "name": "eric-weixin-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal WeChat relay: one owner chats with Eric over Tencent iLink, without OpenClaw.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "ilink_appid": "bot",
+  "scripts": {
+    "login": "node login.mjs",
+    "start": "node src/cli.mjs serve",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+*.log
+*.tmp
+
+# runtime state and secrets: never commit
+data/
+**/data/
+DISCONNECTED.txt
+secrets/
+*.pid
+.env
+.env.*
+*-convo.jsonl
+!skill/source/examples/wechat-convo.example.jsonl
+wechat-mode.txt
+login-qr.png

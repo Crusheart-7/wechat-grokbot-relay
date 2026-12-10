@@ -1,0 +1,4 @@
+{
+  "url": "https://api2.cursor.sh/automations/webhook/<YOUR_WEBHOOK_ID>",
+  "key": "<YOUR_WEBHOOK_SENDER_KEY>"
+}
